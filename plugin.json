@@ -1,0 +1,17 @@
+{
+  "name": "sql-clickhouse-duckdb-olap",
+  "displayName": "Fast Analytical Workloads with DuckDB and ClickHouse Schemas (Tác vụ Phân tích Tốc độ Cao với DuckDB và ClickHouse Schemas)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-clickhouse-duckdb-olap",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fast Analytical Workloads with DuckDB and ClickHouse Schemas | Tác vụ Phân tích Tốc độ Cao với DuckDB và ClickHouse Schemas - Thiết kế schema OLAP dạng cột và luồng nạp dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-clickhouse-duckdb-olap (Tác vụ Phân tích Tốc độ Cao với DuckDB và ClickHouse Schemas) to my current task",
+    "Validate inputs and checklist for sql-clickhouse-duckdb-olap"
+  ]
+}
